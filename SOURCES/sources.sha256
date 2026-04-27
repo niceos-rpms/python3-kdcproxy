@@ -1,0 +1,4 @@
+e4c11110ef8b80f03c3a74a8dfd814910e55c3e4db4365b6401a53edbc997570  Drop-coverage-from-tests.patch
+fba5b4ed3b08540b0862c91f694862423a71be84ab80f4bc6bf5d1c23625a625  Use-dedicated-kdcproxy-logger.patch
+a137706334eb9bfb7c04473025d73ec773df99d86ac550e6556f9e5e09550e00  Use-exponential-backoff-for-connection-retries.patch
+064386498125794dddbf710fc33fdc4d75a10b5ebe322f8dd8fd1c3e5edab2cb  kdcproxy-1.0.0.tar.gz

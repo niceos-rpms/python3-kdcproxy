@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "patches": 3,
+    "sources": 1,
+    "total": 4
+  },
+  "items": [
+    {
+      "dst_name": "kdcproxy-1.0.0.tar.gz",
+      "gost12": "b19fffe4ab174e3e18c71d9af9ac4b96ef9cd72e6a93ef7cb73137f4aec47188",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "kdcproxy-1.0.0.tar.gz",
+      "remote_url": "https://github.com/latchset/kdcproxy/releases/download/v1.0.0/kdcproxy-1.0.0.tar.gz",
+      "sha256": "064386498125794dddbf710fc33fdc4d75a10b5ebe322f8dd8fd1c3e5edab2cb",
+      "size": 22284,
+      "token": "https://github.com/latchset/kdcproxy/releases/download/v1.0.0/kdcproxy-1.0.0.tar.gz",
+      "wanted": "kdcproxy-1.0.0.tar.gz"
+    },
+    {
+      "dst_name": "Drop-coverage-from-tests.patch",
+      "gost12": "f700ead0cdc85b8a4bd6b67f02c451a88ec42ab4d23c837bc741581587629822",
+      "index": 0,
+      "kind": "Patch",
+      "pool_path": "Drop-coverage-from-tests.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Drop-coverage-from-tests.patch",
+      "sha256": "e4c11110ef8b80f03c3a74a8dfd814910e55c3e4db4365b6401a53edbc997570",
+      "size": 2537,
+      "token": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Drop-coverage-from-tests.patch",
+      "wanted": "Drop-coverage-from-tests.patch"
+    },
+    {
+      "dst_name": "Use-exponential-backoff-for-connection-retries.patch",
+      "gost12": "5902c3ee5bd34269b2df183262ba432e78e32eb06c3dd38ed50d5d23d7b7fdc0",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "Use-exponential-backoff-for-connection-retries.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Use-exponential-backoff-for-connection-retries.patch",
+      "sha256": "a137706334eb9bfb7c04473025d73ec773df99d86ac550e6556f9e5e09550e00",
+      "size": 6415,
+      "token": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Use-exponential-backoff-for-connection-retries.patch",
+      "wanted": "Use-exponential-backoff-for-connection-retries.patch"
+    },
+    {
+      "dst_name": "Use-dedicated-kdcproxy-logger.patch",
+      "gost12": "368f8729c231be71dacb1de632d2991f5c8bebc30f1f6da15f64aa9c368ab5e4",
+      "index": 2,
+      "kind": "Patch",
+      "pool_path": "Use-dedicated-kdcproxy-logger.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Use-dedicated-kdcproxy-logger.patch",
+      "sha256": "fba5b4ed3b08540b0862c91f694862423a71be84ab80f4bc6bf5d1c23625a625",
+      "size": 2442,
+      "token": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Use-dedicated-kdcproxy-logger.patch",
+      "wanted": "Use-dedicated-kdcproxy-logger.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-kdcproxy",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.0.0-1",
+    "name": "python3-kdcproxy",
+    "release": "1",
+    "version": "1.0.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-kdcproxy.spec",
+    "gost12": "995a4087fbe48aa6125d72f51e9f8a38c1f32beeb0aef782af148a14123786dc",
+    "preprocessed_sha256": "966421a6435e43bbfb320a55ea168c38b584db99e9e150a519a8f88621325473",
+    "sha256": "4245fed0cf44a8707ff94a1dee0ae9cb33cd0ae521ec710df4e11fa9701b4cfa"
+  }
+}

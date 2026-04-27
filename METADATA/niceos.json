@@ -1,0 +1,146 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:latchset:kdcproxy:*:*:*:*:*:*:*:*",
+      "reason": "github latchset/kdcproxy"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-kdcproxy:python3-kdcproxy:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "git",
+      "python3-devel",
+      "python3-dns",
+      "python3-pyasn1",
+      "python3-setuptools"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/kdcproxy@1.0.0",
+    "purl_rpm": "pkg:rpm/python3-kdcproxy@1.0.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "kdcproxy",
+      "version": "1.0.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "73bc1be9d68b9f31d06b579b8605c9a1c8137e5aee357fa91ff832eafbbe86d1",
+  "metadata_format": 2,
+  "package_dir": "python3-kdcproxy",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-kdcproxy.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "kdcproxy-1.0.0.tar.gz",
+        "gost12": "b19fffe4ab174e3e18c71d9af9ac4b96ef9cd72e6a93ef7cb73137f4aec47188",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "kdcproxy-1.0.0.tar.gz",
+        "remote_url": "https://github.com/latchset/kdcproxy/releases/download/v1.0.0/kdcproxy-1.0.0.tar.gz",
+        "sha256": "064386498125794dddbf710fc33fdc4d75a10b5ebe322f8dd8fd1c3e5edab2cb",
+        "size": 22284,
+        "token": "https://github.com/latchset/kdcproxy/releases/download/v1.0.0/kdcproxy-1.0.0.tar.gz",
+        "wanted": "kdcproxy-1.0.0.tar.gz"
+      },
+      {
+        "dst_name": "Drop-coverage-from-tests.patch",
+        "gost12": "f700ead0cdc85b8a4bd6b67f02c451a88ec42ab4d23c837bc741581587629822",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "Drop-coverage-from-tests.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Drop-coverage-from-tests.patch",
+        "sha256": "e4c11110ef8b80f03c3a74a8dfd814910e55c3e4db4365b6401a53edbc997570",
+        "size": 2537,
+        "token": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Drop-coverage-from-tests.patch",
+        "wanted": "Drop-coverage-from-tests.patch"
+      },
+      {
+        "dst_name": "Use-exponential-backoff-for-connection-retries.patch",
+        "gost12": "5902c3ee5bd34269b2df183262ba432e78e32eb06c3dd38ed50d5d23d7b7fdc0",
+        "index": 1,
+        "kind": "Patch",
+        "pool_path": "Use-exponential-backoff-for-connection-retries.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Use-exponential-backoff-for-connection-retries.patch",
+        "sha256": "a137706334eb9bfb7c04473025d73ec773df99d86ac550e6556f9e5e09550e00",
+        "size": 6415,
+        "token": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Use-exponential-backoff-for-connection-retries.patch",
+        "wanted": "Use-exponential-backoff-for-connection-retries.patch"
+      },
+      {
+        "dst_name": "Use-dedicated-kdcproxy-logger.patch",
+        "gost12": "368f8729c231be71dacb1de632d2991f5c8bebc30f1f6da15f64aa9c368ab5e4",
+        "index": 2,
+        "kind": "Patch",
+        "pool_path": "Use-dedicated-kdcproxy-logger.patch",
+        "remote_url": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Use-dedicated-kdcproxy-logger.patch",
+        "sha256": "fba5b4ed3b08540b0862c91f694862423a71be84ab80f4bc6bf5d1c23625a625",
+        "size": 2442,
+        "token": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Use-dedicated-kdcproxy-logger.patch",
+        "wanted": "Use-dedicated-kdcproxy-logger.patch"
+      }
+    ],
+    "patches_total": 3,
+    "sources_total": 1,
+    "total": 4
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.0.0-1",
+    "gost12": "995a4087fbe48aa6125d72f51e9f8a38c1f32beeb0aef782af148a14123786dc",
+    "license": "MIT",
+    "name_tag": "python3-kdcproxy",
+    "preprocessed_sha256": "966421a6435e43bbfb320a55ea168c38b584db99e9e150a519a8f88621325473",
+    "release": "1",
+    "sha256": "4245fed0cf44a8707ff94a1dee0ae9cb33cd0ae521ec710df4e11fa9701b4cfa",
+    "summary": "Python library for Kerberos KDC proxying",
+    "url": "https://github.com/latchset/kdcproxy",
+    "version": "1.0.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "latchset/kdcproxy"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com",
+      "src.fedoraproject.org"
+    ]
+  }
+}

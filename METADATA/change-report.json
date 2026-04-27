@@ -1,0 +1,66 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "python3-kdcproxy",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "1.0.0-1",
+        "old": "1.0.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "python3-kdcproxy",
+        "old": "python3-kdcproxy"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "1.0.0",
+        "old": "1.0.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 4,
+      "old_total": 4,
+      "removed": [],
+      "unchanged": [
+        "Drop-coverage-from-tests.patch",
+        "Use-dedicated-kdcproxy-logger.patch",
+        "Use-exponential-backoff-for-connection-retries.patch",
+        "kdcproxy-1.0.0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "4245fed0cf44a8707ff94a1dee0ae9cb33cd0ae521ec710df4e11fa9701b4cfa",
+      "exists_in_core": true,
+      "new_sha256": "4245fed0cf44a8707ff94a1dee0ae9cb33cd0ae521ec710df4e11fa9701b4cfa",
+      "old_lock_sha256": "4245fed0cf44a8707ff94a1dee0ae9cb33cd0ae521ec710df4e11fa9701b4cfa"
+    },
+    "spec_file": "python3-kdcproxy.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "python3-kdcproxy",
+  "run_id": "20260427T175349Z"
+}

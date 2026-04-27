@@ -1,0 +1,218 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/latchset/kdcproxy"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-kdcproxy",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-kdcproxy"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4245fed0cf44a8707ff94a1dee0ae9cb33cd0ae521ec710df4e11fa9701b4cfa"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "73bc1be9d68b9f31d06b579b8605c9a1c8137e5aee357fa91ff832eafbbe86d1"
+        }
+      ],
+      "purl": "pkg:rpm/python3-kdcproxy@1.0.0-1",
+      "type": "library",
+      "version": "1.0.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "064386498125794dddbf710fc33fdc4d75a10b5ebe322f8dd8fd1c3e5edab2cb"
+        }
+      ],
+      "name": "kdcproxy-1.0.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/latchset/kdcproxy/releases/download/v1.0.0/kdcproxy-1.0.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "kdcproxy-1.0.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e4c11110ef8b80f03c3a74a8dfd814910e55c3e4db4365b6401a53edbc997570"
+        }
+      ],
+      "name": "Drop-coverage-from-tests.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Drop-coverage-from-tests.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Drop-coverage-from-tests.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a137706334eb9bfb7c04473025d73ec773df99d86ac550e6556f9e5e09550e00"
+        }
+      ],
+      "name": "Use-exponential-backoff-for-connection-retries.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Use-exponential-backoff-for-connection-retries.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Use-exponential-backoff-for-connection-retries.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "fba5b4ed3b08540b0862c91f694862423a71be84ab80f4bc6bf5d1c23625a625"
+        }
+      ],
+      "name": "Use-dedicated-kdcproxy-logger.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/python-kdcproxy/raw/rawhide/f/Use-dedicated-kdcproxy-logger.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "Use-dedicated-kdcproxy-logger.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "kdcproxy",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-kdcproxy"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-kdcproxy"
+        }
+      ],
+      "purl": "pkg:pypi/kdcproxy@1.0.0",
+      "type": "library",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/latchset/kdcproxy"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-kdcproxy",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-kdcproxy"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.0.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4245fed0cf44a8707ff94a1dee0ae9cb33cd0ae521ec710df4e11fa9701b4cfa"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "73bc1be9d68b9f31d06b579b8605c9a1c8137e5aee357fa91ff832eafbbe86d1"
+        }
+      ],
+      "purl": "pkg:rpm/python3-kdcproxy@1.0.0-1",
+      "type": "library",
+      "version": "1.0.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
